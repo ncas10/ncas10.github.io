@@ -1,80 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tools & Utilities</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micro Toolkit</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
     <header>
-        <h1></h1>
-        <a href="#" id="builtby">Built by Nunzio Casto</a>
+      <h1></h1>
+      <a href="#" id="builtby">Built by Nunzio Casto</a>
     </header>
-
     <main>
-        <h2>Tools & Utilities</h2>
-        <p class="subtitle">
-            A growing collection of simple, browser-based utilities designed to make everyday tasks easier.
-        </p>
-
-        <div class="tools">
-
-            <a href="https://ncas10.github.io/case-converter" class="card">
-                <h3>Case Converter</h3>
-                <p>Convert text between different cases.</p>
-            </a>
-          
-            <a href="https://ncas10.github.io/gp-calculator" class="card">
-                <h3>GP Calculator</h3>
-                <p>Calculate gross profit and margins.</p>
-            </a>
-            
-            <a href="#" class="card">
-                <h3>My Work Week </h3>
-                <p><i>(Coming Soon) </i>7 Day Planner </p>
-            </a>
-          
-            <a href="https://ncas10.github.io/phonetic-converter" class="card">
-                <h3>Phonetic Converter</h3>
-                <p>Convert text into phonetic spelling.</p>
-            </a>
-           
-         
-        </div>
+      <h2>Tools & Utilities</h2>
+      <p class="subtitle"> A growing collection of simple, browser-based utilities designed to make everyday tasks easier. </p>
+      <div class="tools">
+        <a href="https://ncas10.github.io/case-converter" class="card">
+          <h3>Case Converter</h3>
+          <p>Convert text between different cases.</p>
+        </a>
+        <a href="https://ncas10.github.io/gp-calculator" class="card">
+          <h3>GP Calculator</h3>
+          <p>Calculate gross profit and margins.</p>
+        </a>
+        <a href="#" class="card">
+          <h3>My Work Week </h3>
+          <p>
+            <i>(Coming Soon) </i>7 Day Planner
+          </p>
+        </a>
+        <a href="https://ncas10.github.io/phonetic-converter" class="card">
+          <h3>Phonetic Converter</h3>
+          <p>Convert text into phonetic spelling.</p>
+        </a>
+      </div>
     </main>
-<div class="modal-backdrop" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title">
-  <div class="modal-box">
-    <div class="modal-header">
-      <h3 id="about-title">About this toolbox</h3>
-      <button type="button" class="modal-close" id="close-about" aria-label="Close">✕</button>
+    <div class="modal-backdrop" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <div class="modal-box">
+        <div class="modal-header">
+          <h3 id="about-title">About Me</h3>
+          <button type="button" class="modal-close" id="close-about" aria-label="Close">✕</button>
+        </div>
+        <p class="modal-body"> Hi, I’m <strong style="color:#f4f4f5;">Nunzio Casto</strong> — a project manager who builds small, fast browser tools to make everyday tasks easier. </p>
+        <div class="modal-actions"></div>
+      </div>
     </div>
-    <p class="modal-body">
-      Hi, I’m <strong style="color:#f4f4f5;">Nunzio Casto</strong> — a project manager who builds small, fast browser tools to solve everyday workflow friction.
-    </p>
-    <div class="modal-actions">
-
-    </div>
-  </div>
-</div>
-<script>
-  const modal = document.getElementById("about-modal");
-  const openBtn = document.getElementById("builtby");
-  const closeBtn = document.getElementById("close-about");
-
-  openBtn.addEventListener("click", (e) => {
-    e.preventDefault();
-    modal.classList.add("is-open");
-  });
-  closeBtn.addEventListener("click", () => modal.classList.remove("is-open"));
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) modal.classList.remove("is-open");
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") modal.classList.remove("is-open");
-  });
-</script>
-
-</body>
+    <script>
+      const modal = document.getElementById("about-modal");
+      const openBtn = document.getElementById("builtby");
+      const closeBtn = document.getElementById("close-about");
+      openBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        modal.classList.add("is-open");
+      });
+      closeBtn.addEventListener("click", () => modal.classList.remove("is-open"));
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.remove("is-open");
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") modal.classList.remove("is-open");
+      });
+    </script>
+  </body>
 </html>
